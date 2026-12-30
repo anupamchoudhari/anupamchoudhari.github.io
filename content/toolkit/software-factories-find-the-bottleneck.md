@@ -232,4 +232,4 @@ Every enterprise has a backlog of things that were always "not worth it", or "im
 
 That backlog is where the frontier is. When execution is nearly free, the question for leaders changes. We stop asking how to do the same work with fewer people and start asking what becomes worth doing, and what we have to rebuild so we can verify it.
 
-Rebuilding the checks is the hard part, and it forces a decision about how much we are willing to let run without a human watching. That is the subject of an upcoming post.
+Rebuilding the checks is the hard part, and it forces a decision about how much we are willing to let run without a human watching. That is the subject of [Part 2: Decide What Goes Dark](/software-factories-decide-what-goes-dark/).
